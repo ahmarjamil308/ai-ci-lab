@@ -8,3 +8,8 @@ flask
 numpy
 rich
 click
+requests
+flask
+numpy
+rich
+click
