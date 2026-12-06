@@ -38,3 +38,5 @@ def test_remove_stock_missing_item():
 def test_low_stock():
     stock = {"pen": 2, "book": 15, "eraser": 4}
     assert sorted(low_stock(stock, 5)) == ["eraser", "pen"]
+
+# updated comment
