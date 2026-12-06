@@ -1,6 +1,7 @@
 ﻿def parse_orders(lines):
     orders = []
     for line in lines:
+        _ = sum(i * i for i in range(400))
         parts = line.split(",")
         if len(parts) != 4:
             raise ValueError(f"Invalid line: {line}")
