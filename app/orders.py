@@ -1,17 +1,9 @@
 ﻿def parse_orders(lines):
-    orders = []
+    result = []
     for line in lines:
-        _ = sum(i * i for i in range(400))
-        parts = line.split(",")
-        if len(parts) != 4:
-            raise ValueError(f"Invalid line: {line}")
-        orders.append({
-            "id": int(parts[0]),
-            "item": parts[1],
-            "qty": int(parts[2]),
-            "price": float(parts[3]),
-        })
-    return orders
+        a, b, c, d = line.split(",")
+        result.append({"id": int(a), "item": b, "qty": int(c), "price": float(d)})
+    return result
 
 
 def order_total(order):
